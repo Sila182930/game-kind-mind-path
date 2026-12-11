@@ -2,7 +2,7 @@ import { SceneManager } from "./core/sceneManager.js";
 import { preloadSceneImages } from "./core/assetLoader.js";
 import { setPlayer, setFragment, getState } from "./core/state.js";
 import { savePlayer, saveGame } from "./core/save.js";
-import "./core/fullscreen.js";
+import "./core/displayMode.js";
 
 const game = document.getElementById("game");
 const manager = new SceneManager(game);
