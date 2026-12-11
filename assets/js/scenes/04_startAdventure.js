@@ -1,5 +1,5 @@
 export function render(container) {
-    container.innerHTML = "<img class=\"bg\" id=\"background\" src=\"assets/images/04_start_adventure/bg.jpg\" alt=\"\">\n    <section class=\"story-panel\" id=\"introPanel\" aria-live=\"polite\">\n        <p id=\"introText\"></p>\n    </section>\n    <section class=\"story-panel final-panel\" id=\"finalPanel\" aria-live=\"polite\" hidden>\n        <p id=\"finalText\"></p>\n        <a href=\"#05-sapan-break\"><p class=\"continue-prompt\">กดเพื่อดำเนินการต่อ</p></a>\n    </section>\n    \n    ";
+    container.innerHTML = "<img class=\"bg\" id=\"background\" src=\"assets/images/04_Start_Adventure/BG.jpg\" alt=\"\">\n    <section class=\"story-panel\" id=\"introPanel\" aria-live=\"polite\">\n        <p id=\"introText\"></p>\n    </section>\n    <section class=\"story-panel final-panel\" id=\"finalPanel\" aria-live=\"polite\" hidden>\n        <p id=\"finalText\"></p>\n        <a href=\"#05-sapan-break\"><p class=\"continue-prompt\">กดเพื่อดำเนินการต่อ</p></a>\n    </section>\n    \n    ";
 
     const queryName = sessionStorage.getItem("playerName");
             const playerName = queryName && queryName.trim() ? queryName.trim() : "à¸œà¸¹à¹‰à¸à¸¥à¹‰à¸²";

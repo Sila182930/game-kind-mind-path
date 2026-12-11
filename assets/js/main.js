@@ -1,8 +1,8 @@
-import { SceneManager } from "assets/js/core/sceneManager.js";
-import { preloadSceneImages } from "assets/js/core/assetLoader.js";
-import { setPlayer, setFragment, getState } from "assets/js/core/state.js";
-import { savePlayer, saveGame } from "assets/js/core/save.js";
-import "assets/js/core/fullscreen.js";
+import { SceneManager } from "./core/sceneManager.js";
+import { preloadSceneImages } from "./core/assetLoader.js";
+import { setPlayer, setFragment, getState } from "./core/state.js";
+import { savePlayer, saveGame } from "./core/save.js";
+import "./core/fullscreen.js";
 
 const game = document.getElementById("game");
 const manager = new SceneManager(game);

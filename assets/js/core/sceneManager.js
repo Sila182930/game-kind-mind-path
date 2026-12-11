@@ -11,13 +11,13 @@ const sceneStyles = new Map([
 
 const sceneModules = new Map([
     ["01-start", () => import("../scenes/01_start.js")],
-    ["02-create-character", () => import("assets/js/scenes/02_createCharacter.js")],
-    ["03-meeting-friend", () => import("assets/js/scenes/03_meetingFriend.js")],
-    ["04-start-adventure", () => import("assets/js/scenes/04_startAdventure.js")],
-    ["05-sapan-break", () => import("assets/js/scenes/05_sapanBreak.js")],
-    ["06-player-fall", () => import("assets/js/scenes/06_playerFall.js")],
-    ["07-first-minigame", () => import("assets/js/scenes/07_firstMinigame.js")],
-    ["08-second-minigame", () => import("assets/js/scenes/08_secondMinigame.js")]
+    ["02-create-character", () => import("../scenes/02_createCharacter.js")],
+    ["03-meeting-friend", () => import("../scenes/03_meetingFriend.js")],
+    ["04-start-adventure", () => import("../scenes/04_startAdventure.js")],
+    ["05-sapan-break", () => import("../scenes/05_sapanBreak.js")],
+    ["06-player-fall", () => import("../scenes/06_playerFall.js")],
+    ["07-first-minigame", () => import("../scenes/07_firstMinigame.js")],
+    ["08-second-minigame", () => import("../scenes/08_secondMinigame.js")]
 ]);
 
 export class SceneManager {
