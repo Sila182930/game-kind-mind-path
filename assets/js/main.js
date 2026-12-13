@@ -1,5 +1,5 @@
 import { SceneManager } from "./core/sceneManager.js";
-import { preloadSceneImages } from "./core/assetLoader.js";
+import { preloadSceneImages, preloadNextSceneImages } from "./core/assetLoader.js";
 import { setPlayer, setFragment, getState } from "./core/state.js";
 import { savePlayer, saveGame } from "./core/save.js";
 import "./core/displayMode.js";
@@ -13,7 +13,10 @@ window.gameSave = { savePlayer, saveGame };
 async function route() {
     const sceneId = window.location.hash.replace(/^#/, "") || "01-start";
     await manager.show(sceneId);
-    await preloadSceneImages(game);
+    await Promise.all([
+        preloadSceneImages(game),
+        preloadNextSceneImages(sceneId)
+    ]);
 }
 
 document.addEventListener("click", (event) => {
