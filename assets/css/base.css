@@ -21,7 +21,7 @@ body {
     background: #000;
     font-family: "Noto Sans Thai", Kanit, sans-serif;
 }
-
+/* 
 #game {
     position: relative;
     width: 100%;
@@ -39,7 +39,7 @@ body {
     object-fit: contain !important;
     object-position: center center !important;
     transform: translate(-50%, -50%) !important;
-}
+} */
 
 a {
     color: inherit;
