@@ -83,3 +83,27 @@ input {
         font-size: 22px;
     }
 }
+
+#game .story-panel,
+#game .story-popup,
+#game .narration {
+    box-sizing: border-box;
+    width: min(69vw, 54rem);
+    max-height: 61.5vh;
+    max-height: 61.5dvh;
+    overflow-y: auto;
+    padding: clamp(0.5625rem, 1.5vw, 1.125rem) clamp(0.65625rem, 2.25vw, 1.40625rem);
+    font-size: clamp(0.75rem, calc(0.675rem + 0.3375vw), 0.890625rem);
+}
+
+#game .story-panel p,
+#game .story-popup p,
+#game .narration p {
+    font-size: inherit;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+#game .story-panel h2 {
+    font-size: inherit;
+}
