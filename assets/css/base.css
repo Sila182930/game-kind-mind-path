@@ -21,25 +21,21 @@ body {
     background: #000;
     font-family: "Noto Sans Thai", Kanit, sans-serif;
 }
-/* 
-#game {
-    position: relative;
-    width: 100%;
-    height: 100vh;
-}
 
-.bg,
-.frame,
-.background-link img {
+/* Keep every scene background centered at a consistent viewport scale. */
+#game .bg,
+#game .frame,
+#game .background-link img {
     position: fixed !important;
     top: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
     left: 50% !important;
     width: 100vw !important;
-    height: 100vh !important;
-    object-fit: contain !important;
-    object-position: center center !important;
+    height: auto !important;
+    max-width: none !important;
     transform: translate(-50%, -50%) !important;
-} */
+}
 
 a {
     color: inherit;
