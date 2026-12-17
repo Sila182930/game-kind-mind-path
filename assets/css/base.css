@@ -24,8 +24,7 @@ body {
 
 /* Keep every scene background centered at a consistent viewport scale. */
 #game .bg,
-#game .frame,
-#game .background-link img {
+#game .frame {
     position: fixed !important;
     top: 50% !important;
     right: auto !important;
@@ -74,6 +73,112 @@ input {
     outline-offset: 3px;
 }
 
+.account-menu[hidden],
+.account-menu-panel[hidden] {
+    display: none;
+}
+
+.account-menu {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    z-index: 10001;
+}
+
+.account-menu-toggle {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 5px;
+    border: 2px solid rgba(214, 173, 97, 0.95);
+    border-radius: 50%;
+    color: var(--game-cream);
+    background: rgba(24, 18, 13, 0.92);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+}
+
+.account-menu-toggle span {
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition: transform 160ms ease, opacity 160ms ease;
+}
+
+.account-menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.account-menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.account-menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+.account-menu-toggle:hover,
+.account-menu-item:not(:disabled):hover {
+    background: rgba(67, 47, 28, 0.98);
+}
+
+.account-menu-toggle:focus-visible,
+.account-menu-item:focus-visible {
+    outline: 3px solid #fff1b5;
+    outline-offset: 3px;
+}
+
+.account-menu-panel {
+    position: absolute;
+    top: 58px;
+    right: 0;
+    width: min(250px, calc(100vw - 24px));
+    overflow: hidden;
+    border: 1px solid rgba(214, 173, 97, 0.75);
+    border-radius: 12px;
+    color: var(--game-cream);
+    background: rgba(24, 18, 13, 0.97);
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.5);
+}
+
+.account-menu-name {
+    padding: 14px 16px;
+    overflow-wrap: anywhere;
+    font-weight: 700;
+}
+
+.account-menu-item {
+    width: 100%;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 16px;
+    border: 0;
+    border-top: 1px solid rgba(214, 173, 97, 0.2);
+    color: inherit;
+    background: transparent;
+    text-align: left;
+}
+
+.account-menu-item:disabled {
+    color: rgba(255, 243, 212, 0.68);
+    cursor: not-allowed;
+}
+
+.account-menu-item span {
+    color: var(--game-gold);
+    font-size: 0.8em;
+}
+
+.account-menu-logout {
+    cursor: pointer;
+}
+
 @media (max-width: 600px) {
     .fullscreen-toggle {
         right: 12px;
@@ -81,6 +186,20 @@ input {
         width: 44px;
         height: 44px;
         font-size: 22px;
+    }
+
+    .account-menu {
+        top: 12px;
+        right: 12px;
+    }
+
+    .account-menu-toggle {
+        width: 44px;
+        height: 44px;
+    }
+
+    .account-menu-panel {
+        top: 54px;
     }
 }
 

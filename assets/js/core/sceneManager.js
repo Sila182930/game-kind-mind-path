@@ -1,4 +1,6 @@
 const sceneStyles = new Map([
+    ["00-login", "assets/css/scenes/00_login.css"],
+    ["00-register", "assets/css/scenes/00_register.css"],
     ["01-start", "assets/css/scenes/01_start.css"],
     ["02-create-character", "assets/css/scenes/02_create_character.css"],
     ["03-meeting-friend", "assets/css/scenes/03_meeting_friend.css"],
@@ -10,6 +12,8 @@ const sceneStyles = new Map([
 ]);
 
 const sceneModules = new Map([
+    ["00-login", () => import("../scenes/00_login.js")],
+    ["00-register", () => import("../scenes/00_register.js")],
     ["01-start", () => import("../scenes/01_start.js")],
     ["02-create-character", () => import("../scenes/02_createCharacter.js")],
     ["03-meeting-friend", () => import("../scenes/03_meetingFriend.js")],

@@ -1,5 +1,22 @@
 export function render(container) {
-    container.innerHTML = "<img class=\"bg\" src=\"assets/images/07_First_minigame/BG.png\" alt=\"\">\n    <img class=\"img_minigame sapan\" src=\"assets/images/07_First_minigame/sapan.png\" alt=\"à¸ªà¸°à¸žà¸²à¸™ à¸à¸”à¹€à¸žà¸·à¹ˆà¸­à¹à¸ªà¸”à¸‡à¸•à¸±à¸§à¹€à¸¥à¸·à¸­à¸\" role=\"button\" tabindex=\"0\" aria-expanded=\"false\">\n    <div class=\"choice\" hidden>\n        <img class=\"minigame img1\" src=\"assets/images/07_First_minigame/1.png\" alt=\"à¸Šà¸´à¹‰à¸™à¸ªà¹ˆà¸§à¸™à¸„à¸§à¸²à¸¡à¹€à¸‚à¹‰à¸²à¹ƒà¸ˆ\" role=\"button\" tabindex=\"0\" aria-label=\"à¹€à¸¥à¸·à¸­à¸à¸Šà¸´à¹‰à¸™à¸ªà¹ˆà¸§à¸™à¸„à¸§à¸²à¸¡à¹€à¸‚à¹‰à¸²à¹ƒà¸ˆ\">\n        <img class=\"minigame img2\" src=\"assets/images/07_First_minigame/2.png\" alt=\"\">\n        <img class=\"minigame img3\" src=\"assets/images/07_First_minigame/3.png\" alt=\"\">\n    </div>\n    <img class=\"took\" src=\"assets/images/07_First_minigame/4.png\" alt=\"à¸Šà¸´à¹‰à¸™à¸ªà¹ˆà¸§à¸™à¸„à¸§à¸²à¸¡à¹€à¸‚à¹‰à¸²à¹ƒà¸ˆ 1\">\n    <div class=\"screen-fade\" id=\"screenFade\"></div>\n    <img class=\"light-character\" id=\"lightCharacter\" src=\"assets/images/characters/light.png\" alt=\"Light\" hidden>\n    <section class=\"narration\" id=\"narration\" role=\"dialog\" aria-label=\"à¸„à¸³à¸šà¸£à¸£à¸¢à¸²à¸¢ Light\" aria-live=\"polite\" hidden>\n        <p>Light: สิ่งที่เกิดขึ้นจริงคือ สะพานถล่มและทุกคนพลัดออกจากกัน</p>\n        <p>ส่วนเรื่องที่ว่าจะเกิดอะไรต่อไป ใครจะเป็นอันตราย หรือเราจะช่วยทุกคนได้หรือไม่ เป็นสิ่งที่จิตใจอาจคิดเติมต่อจากความเป็นจริงที่เกิดขึ้น การมองโลกตามเป็นจริงจะช่วยให้เรารับมือกับเรื่องต่างๆ ได้ดีมากขึ้น</p>\n        <p class=\"fragment-found\">พบชิ้นส่วนความเข้าใจ 1/5</p>\n        <a class=\"continue-prompt\" href=\"\">กดเพื่อดำเนินการต่อ</a>\n    </section>\n    \n    ";
+    container.innerHTML = `
+        <img class="bg" src="assets/images/07_First_minigame/BG.png" alt="">
+        <img class="img_minigame sapan" src="assets/images/07_First_minigame/sapan.png" alt="Bridge – Click to show options" role="button" tabindex="0" aria-expanded="false">
+        <div class="choice" hidden>
+            <img class="minigame img1" src="assets/images/07_First_minigame/1.png" alt="Component of understanding" role="button" tabindex="0" aria-label="Select a component of understanding">
+            <img class="minigame img2" src="assets/images/07_First_minigame/2.png" alt="">
+            <img class="minigame img3" src="assets/images/07_First_minigame/3.png" alt="">
+        </div>
+        <img class="took" src="assets/images/07_First_minigame/4.png" alt="Understanding Component 1">
+        <div class="screen-fade" id="screenFade"></div>
+        <img class="light-character" id="lightCharacter" src="assets/images/characters/light.png" alt="Light" hidden>
+        <section class="narration" id="narration" role="dialog" aria-label="Description Light" aria-live="polite" hidden>
+            <p>Light: สิ่งที่เกิดขึ้นจริงคือ สะพานถล่มและทุกคนพลัดออกจากกัน</p>
+            <p>ส่วนเรื่องที่ว่าจะเกิดอะไรต่อไป ใครจะเป็นอันตราย หรือเราจะช่วยทุกคนได้หรือไม่ เป็นสิ่งที่จิตใจอาจคิดเติมต่อจากความเป็นจริงที่เกิดขึ้น การมองโลกตามเป็นจริงจะช่วยให้เรารับมือกับเรื่องต่างๆ ได้ดีมากขึ้น</p>
+            <p class="fragment-found">พบชิ้นส่วนความเข้าใจ 1/5</p>
+            <a class="continue-prompt" href="">กดเพื่อดำเนินการต่อ</a>
+        </section>
+    `;
 
     const sapan = document.querySelector(".sapan");
             const choices = document.querySelector(".choice");

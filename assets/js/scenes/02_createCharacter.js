@@ -1,5 +1,38 @@
 export function render(container) {
-    container.innerHTML = "<img class=\"bg\" src=\"assets/images/02_create_character/01.jpg\" alt=\"Scene 2\">\n    <main class=\"character-menu\" aria-label=\"Scene 2\">\n        <section class=\"gender-panel\" aria-labelledby=\"genderTitle\">\n            <h1 class=\"gender-title\" id=\"genderTitle\">เลือกเพศ</h1>\n            <div class=\"gender-options\">\n                <button class=\"gender-option girl\" type=\"button\" aria-label=\"option girl\" aria-pressed=\"false\">\n                    <img src=\"assets/images/02_create_character/girl.png\" alt=\"girl\">\n                </button>\n                <button class=\"gender-option boy\" type=\"button\" aria-label=\"option boy\" aria-pressed=\"false\">\n                    <img src=\"assets/images/02_create_character/boy.png\" alt=\"boy\">\n                </button>\n            </div>\n        </section>\n        <button class=\"start\" type=\"button\" aria-label=\"start\">\n            <img src=\"assets/images/02_create_character/start.png\" alt=\"start\">\n        </button>\n        <p class=\"selection-warning\" id=\"selectionWarning\" role=\"alert\" hidden>กรุณาเลือกเพศก่อน</p>\n    </main>\n    <img class=\"character-preview\" id=\"characterPreview\" alt=\"\" hidden>\n    <div class=\"name-modal\" id=\"nameModal\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"nameTitle\" aria-describedby=\"nameDescription\" hidden>\n        <form class=\"name-panel\" id=\"nameForm\">\n            <button class=\"name-close\" id=\"closeNameModal\" type=\"button\" aria-label=\"close\">X</button>\n            <h1 id=\"nameTitle\">ตั้งชื่อนักผจญภัย</h1>\n            <p id=\"nameDescription\">จารึกชื่อของคุณลงในตำนาน ก่อนออกเดินทางสู่โลกแฟนตาซี</p>\n            <label for=\"characterName\">ชื่อตัวละคร </label>\n            <input id=\"characterName\" name=\"characterName\" type=\"text\" maxlength=\"24\" placeholder=\"พิมชื่อที่ต้องการ...\" autocomplete=\"off\" required>\n            <div class=\"name-actions\">\n                <button class=\"name-cancel\" id=\"cancelName\" type=\"button\">ย้อนกลับ</button>\n                <button class=\"name-submit\" type=\"submit\">ยืนยันชื่อ</button>\n            </div>\n        </form>\n    </div>\n    \n    ";
+    container.innerHTML = `
+        <img class="bg" src="assets/images/02_create_character/01.jpg" alt="Scene 2">
+        <main class="character-menu" aria-label="Scene 2">
+            <section class="gender-panel" aria-labelledby="genderTitle">
+                <h1 class="gender-title" id="genderTitle">เลือกเพศ</h1>
+                <div class="gender-options">
+                    <button class="gender-option girl" type="button" aria-label="option girl" aria-pressed="false">
+                        <img src="assets/images/02_create_character/girl.png" alt="girl">
+                    </button>
+                    <button class="gender-option boy" type="button" aria-label="option boy" aria-pressed="false">
+                        <img src="assets/images/02_create_character/boy.png" alt="boy">
+                    </button>
+                </div>
+            </section>
+            <button class="start" type="button" aria-label="start">
+                <img src="assets/images/02_create_character/start.png" alt="start">
+            </button>
+            <p class="selection-warning" id="selectionWarning" role="alert" hidden>กรุณาเลือกเพศก่อน</p>
+        </main>
+        <img class="character-preview" id="characterPreview" alt="" hidden>
+        <div class="name-modal" id="nameModal" role="dialog" aria-modal="true" aria-labelledby="nameTitle" aria-describedby="nameDescription" hidden>
+            <form class="name-panel" id="nameForm">
+                <button class="name-close" id="closeNameModal" type="button" aria-label="close">X</button>
+                <h1 id="nameTitle">ตั้งชื่อนักผจญภัย</h1>
+                <p id="nameDescription">จารึกชื่อของคุณลงในตำนาน ก่อนออกเดินทางสู่โลกแฟนตาซี</p>
+                <label for="characterName">ชื่อตัวละคร </label>
+                <input id="characterName" name="characterName" type="text" maxlength="24" placeholder="พิมชื่อที่ต้องการ..." autocomplete="off" required>
+                <div class="name-actions">
+                    <button class="name-cancel" id="cancelName" type="button">ย้อนกลับ</button>
+                    <button class="name-submit" type="submit">ยืนยันชื่อ</button>
+                </div>
+            </form>
+        </div>
+    `;
 
     const characters = container.querySelectorAll(".girl, .boy");
     const characterPreview = container.querySelector("#characterPreview");
