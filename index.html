@@ -3,11 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project game kind by path</title>
+    <title>Game kind by path</title>
     <link rel="stylesheet" href="assets/css/base.css">
 </head>
 <body>
     <div id="game"></div>
+    <div class="account-menu" id="accountMenu" hidden>
+        <button class="account-menu-toggle" id="accountMenuToggle" type="button" aria-label="เปิดเมนูผู้ใช้" aria-expanded="false" aria-controls="accountMenuPanel">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <section class="account-menu-panel" id="accountMenuPanel" aria-label="เมนูผู้ใช้" hidden>
+            <p class="account-menu-name" id="accountMenuName"></p>
+            <button class="account-menu-item" type="button" disabled>คะแนน <span>เร็วๆ นี้</span></button>
+            <button class="account-menu-item account-menu-logout" id="accountMenuLogout" type="button">ออกจากระบบ</button>
+        </section>
+    </div>
     <script type="module" src="assets/js/main.js"></script>
 </body>
 </html>
