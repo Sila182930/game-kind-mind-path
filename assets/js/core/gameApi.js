@@ -1,6 +1,6 @@
 import { getAuth } from "./state.js";
 
-const API_URL = "https://script.google.com/macros/s/AKfycbxYmDHr44_guYnJINk4kUBCNwOV8btVofdIPY3cUX02WA7IeCH9aQgyNy7kSe1U4LAb/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbyOQhWj9dWlO1u5B_savT643hoMePma-cISbXM3zl7Ik19-qZB0C9yLT6ZIxZ8atG-N/exec";
 
 async function postRequest(payload) {
     if (API_URL.includes("PASTE_DEPLOYMENT_ID")) {
@@ -45,6 +45,18 @@ export function login(studentId, password) {
     });
 }
 
+export function touchSession() {
+    const { token } = getAuth();
+    if (!token) {
+        throw new Error("You must log in before refreshing the session.");
+    }
+
+    return postRequest({
+        action: "touchSession",
+        token
+    });
+}
+
 export function register(studentId, fullName, password) {
     return postRequest({
         action: "register",
@@ -54,15 +66,15 @@ export function register(studentId, fullName, password) {
     });
 }
 
-export function saveResult(result) {
+export function saveProgress(progress) {
     const { token } = getAuth();
     if (!token) {
-        throw new Error("You must log in before saving a game result.");
+        throw new Error("You must log in before saving game progress.");
     }
 
     return postRequest({
-        action: "saveResult",
+        action: "saveProgress",
         token,
-        result
+        progress
     });
 }

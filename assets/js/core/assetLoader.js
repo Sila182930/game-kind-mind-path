@@ -23,16 +23,34 @@ const nextSceneImages = {
         ...Array.from({ length: 8 }, (_, index) => `assets/images/06_Player_Fall/${index + 1}.png`)
     ],
     "06-player-fall": [
-        "assets/images/07_First_minigame/BG.png",
-        "assets/images/07_First_minigame/sapan.png",
-        ...Array.from({ length: 4 }, (_, index) => `assets/images/07_First_minigame/${index + 1}.png`),
+        "assets/images/07_minigame1_First/BG.png",
+        "assets/images/07_minigame1_First/sapan.png",
+        ...Array.from({ length: 4 }, (_, index) => `assets/images/07_minigame1_First/${index + 1}.png`),
         "assets/images/characters/light.png"
     ],
-    "07-first-minigame": [
-        "assets/images/07_First_minigame/BG.png",
+    "07-minigame1-first": [
+        "assets/images/07_minigame1_First/BG.png",
         "assets/images/characters/c_boy.png"
     ],
-    "08-second-minigame": []
+    "08-minigame1-second": [],
+    "09-minigame1-third": [
+        "assets/images/09_minigame1_third/BG.png",
+        "assets/images/characters/light.png",
+        "assets/images/characters/Stress.png",
+        "assets/images/characters/FEAR.png",
+        "assets/images/characters/Blues.png",
+        "assets/images/characters/c_boy.png",
+        "assets/images/characters/c_girl.png"
+    ],
+    "09-four-inner-powers": [
+        "assets/images/09_minigame1_third/BG.png",
+        "assets/images/characters/light.png",
+        "assets/images/characters/Stress.png",
+        "assets/images/characters/FEAR.png",
+        "assets/images/characters/Blues.png",
+        "assets/images/characters/c_boy.png",
+        "assets/images/characters/c_girl.png"
+    ]
 };
 
 export async function preloadImages(paths) {
