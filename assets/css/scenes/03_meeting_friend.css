@@ -46,7 +46,7 @@
         }
 
         .friend-light {
-            animation-delay: 0s;
+            animation-delay: 1s;
             z-index: 1;
         }
 
@@ -56,12 +56,12 @@
         }
 
         .friend-fear {
-            animation-delay: 10s;
+            animation-delay: 9s;
             z-index: 3;
         }
 
         .friend-blues {
-            animation-delay: 15s;
+            animation-delay: 13s;
             z-index: 4;
         }
 
