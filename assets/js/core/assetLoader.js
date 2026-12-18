@@ -32,17 +32,10 @@ const nextSceneImages = {
         "assets/images/07_minigame1_First/BG.png",
         "assets/images/characters/c_boy.png"
     ],
-    "08-minigame1-second": [],
-    "09-minigame1-third": [
-        "assets/images/09_minigame1_third/BG.png",
-        "assets/images/characters/light.png",
-        "assets/images/characters/Stress.png",
-        "assets/images/characters/FEAR.png",
-        "assets/images/characters/Blues.png",
-        "assets/images/characters/c_boy.png",
-        "assets/images/characters/c_girl.png"
+    "08-minigame1-second": [
+        "assets/images/08_minigame1_second/BG.png"
     ],
-    "09-four-inner-powers": [
+    "09-minigame1-third": [
         "assets/images/09_minigame1_third/BG.png",
         "assets/images/characters/light.png",
         "assets/images/characters/Stress.png",
