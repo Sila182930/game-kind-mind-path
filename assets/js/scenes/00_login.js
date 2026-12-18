@@ -100,7 +100,17 @@ export function render(container) {
                 fullName: result.fullName,
                 token: result.token
             });
-            window.location.hash = "#01-start";
+            setPlayer({
+                name: result.progress?.playerName || "",
+                gender: result.progress?.gender || ""
+            });
+            setProgress({
+                totalScore: result.progress?.totalScore,
+                totalDurationSec: result.progress?.totalDurationSec,
+                unlockedItems: result.progress?.unlockedItems,
+                isCompleted: result.progress?.isCompleted
+            });
+            window.location.hash = `#${result.progress?.sceneId || "01-start"}`;
         } catch (error) {
             loginMessage.textContent = error instanceof TypeError
                 ? "Unable to reach the login API. Check the Apps Script URL, deployment access, and CORS."
