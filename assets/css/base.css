@@ -78,6 +78,10 @@ input {
     display: none;
 }
 
+.account-stage-choices[hidden] {
+    display: none;
+}
+
 .account-menu {
     position: fixed;
     top: 18px;
@@ -163,6 +167,11 @@ input {
     color: inherit;
     background: transparent;
     text-align: left;
+}
+
+.account-stage-option {
+    padding-left: 28px;
+    font-size: 0.9em;
 }
 
 .account-menu-item:disabled {
