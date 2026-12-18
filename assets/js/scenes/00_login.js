@@ -1,5 +1,5 @@
 import { login } from "../core/gameApi.js";
-import { setAuth } from "../core/state.js";
+import { setAuth, setPlayer, setProgress } from "../core/state.js";
 
 export function render(container) {
     container.innerHTML = `
