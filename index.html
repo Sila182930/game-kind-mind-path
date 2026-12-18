@@ -16,7 +16,18 @@
         </button>
         <section class="account-menu-panel" id="accountMenuPanel" aria-label="เมนูผู้ใช้" hidden>
             <p class="account-menu-name" id="accountMenuName"></p>
-            <button class="account-menu-item" type="button" disabled>คะแนน <span>เร็วๆ นี้</span></button>
+            <button class="account-menu-item" id="accountMenuStage" type="button" aria-expanded="false" aria-controls="accountStageChoices">เลือกด่าน</button>
+            <div class="account-stage-choices" id="accountStageChoices" hidden>
+                <button class="account-menu-item account-stage-option" type="button" data-scene-id="01-start">เริ่มต้นการเดินทาง</button>
+                <button class="account-menu-item account-stage-option" type="button" data-scene-id="03-meeting-friend">พบเพื่อนร่วมทาง</button>
+                <button class="account-menu-item account-stage-option" type="button" data-scene-id="04-start-adventure">เริ่มออกผจญภัย</button>
+                <button class="account-menu-item account-stage-option" type="button" data-scene-id="05-sapan-break">สะพานถล่ม</button>
+                <button class="account-menu-item account-stage-option" type="button" data-scene-id="06-player-fall">พลัดตกจากสะพาน</button>
+                <button class="account-menu-item account-stage-option" type="button" data-scene-id="07-minigame1-first">บททดสอบที่ 1</button>
+                <button class="account-menu-item account-stage-option" type="button" data-scene-id="08-minigame1-second">บททดสอบที่ 2</button>
+                <button class="account-menu-item account-stage-option" type="button" data-scene-id="09-minigame1-third">บททดสอบที่ 3</button>
+                <button class="account-menu-item account-stage-option" type="button" data-scene-id="09-four-inner-powers">ดินแดนแห่งความสุข</button>
+            </div>
             <button class="account-menu-item account-menu-logout" id="accountMenuLogout" type="button">ออกจากระบบ</button>
         </section>
     </div>
